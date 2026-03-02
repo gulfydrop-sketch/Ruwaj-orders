@@ -16,7 +16,7 @@ import React from 'react';
 
 // --- IMPORTANT: PASTE YOUR PUBLISHED GOOGLE SHEET CSV LINK HERE ---
 // This will make the data visible to EVERYONE who visits the site.
-export const GOOGLE_SHEET_URL: string = "https://docs.google.com/spreadsheets/d/e/2PACX-1vT_5PdX9dIufWyOzIznciWr5VMlChMh_J2bJJRYO6Y7Kv1QuneVIiwkIgDZX7itU0psskUzWfWUbUWc/pub?gid=35687306&single=true&output=csv"; 
+export const GOOGLE_SHEET_URL: string = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRWlRb-p2r-Ot1uhzd1UKvbW1vJpDOlS5Is8jo9vLxeoGw68MK4KnqHhjJlZwZ0Bf0aTjoSq7OivQSe/pub?gid=35687306&single=true&output=csv"; 
 
 export const INITIAL_STATS: OrderStats = {
   totalOrders: 1245,
